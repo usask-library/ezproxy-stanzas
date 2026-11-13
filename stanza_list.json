@@ -1716,7 +1716,7 @@
         "oclcStanzaId": "British_Newspaper_Archive",
         "oclcIncludeFile": "databases/british_newspaper_archive_1761169020175.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_B/British_Newspaper_Archive",
-        "lastUpdated": "2026-04-29"
+        "lastUpdated": "2026-11-11"
     },
     "British_Online_Archives": {
         "name": "British Online Archives",
@@ -3826,7 +3826,7 @@
         "oclcStanzaId": "Findmypast",
         "oclcIncludeFile": "databases/find_my_past_1742323549110.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_F/Findmypast",
-        "lastUpdated": "2025-04-08"
+        "lastUpdated": "2026-11-11"
     },
     "Fitch_Connect": {
         "name": "Fitch Connect",
@@ -4639,7 +4639,7 @@
         "oclcStanzaId": "Infobaselearning",
         "oclcIncludeFile": "databases/infobaselearning.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_I/Infobaselearning",
-        "lastUpdated": "2026-09-08"
+        "lastUpdated": "2026-11-12"
     },
     "Informaworld": {
         "name": "Informaworld",
@@ -8333,7 +8333,7 @@
         "oclcStanzaId": "SciFinder",
         "oclcIncludeFile": "databases/scifinder.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_S/SciFinder",
-        "lastUpdated": "2025-06-03"
+        "lastUpdated": "2026-11-10"
     },
     "Sciquest": {
         "name": "Sciquest",
@@ -8925,7 +8925,7 @@
         "oclcStanzaId": "The_Social_History_Archive",
         "oclcIncludeFile": "databases/the_social_history_archive_1722610743721.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_S/The_Social_History_Archive",
-        "lastUpdated": "2025-06-02"
+        "lastUpdated": "2026-11-11"
     },
     "Thieme": {
         "name": "Thieme",
