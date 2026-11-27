@@ -789,6 +789,14 @@
         "oclcIncludeFile": "databases/anatomytv.txt",
         "lastUpdated": "2022-02-24"
     },
+    "Anatomy_Learning": {
+        "name": "Anatomy Learning",
+        "stanza": "OCLC/Anatomy_Learning.txt",
+        "oclcStanzaId": "Anatomy_Learning",
+        "oclcIncludeFile": "databases/anatomy_learning_1795547365616.txt",
+        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_A/Anatomy_Learning",
+        "lastUpdated": "2026-11-24"
+    },
     "Ancestry_Library": {
         "name": "Ancestry Library",
         "stanza": "OCLC/Ancestry_Library.txt",
@@ -3300,7 +3308,7 @@
         "oclcStanzaId": "EIU_Viewpoint",
         "oclcIncludeFile": "databases/eiu_viewpoint.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_E/EIU_Viewpoint",
-        "lastUpdated": "2025-04-14"
+        "lastUpdated": "2026-11-24"
     },
     "EIU_Viewswire": {
         "name": "EIU Viewswire",
@@ -5414,7 +5422,7 @@
         "oclcStanzaId": "Kweli_TV",
         "oclcIncludeFile": "databases/kwelitv.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_K/Kweli_TV",
-        "lastUpdated": "2026-02-26"
+        "lastUpdated": "2026-11-24"
     },
     "LActualite": {
         "name": "L'Actualite",
@@ -8437,6 +8445,14 @@
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_S/SFDE",
         "lastUpdated": "2019-11-15"
     },
+    "Shanghai_Jiao_Tong_University_Press": {
+        "name": "Shanghai Jiao Tong University Press",
+        "stanza": "OCLC/Shanghai_Jiao_Tong_University_Press.txt",
+        "oclcStanzaId": "Shanghai_Jiao_Tong_University_Press",
+        "oclcIncludeFile": "databases/shanghai_jiao_tong.txt",
+        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_S/Shanghai_Jiao_Tong_University_Press",
+        "lastUpdated": "2026-11-24"
+    },
     "Sheet_Music_Now": {
         "name": "Sheet Music Now",
         "stanza": "OCLC/Sheet_Music_Now.txt",
@@ -9226,6 +9242,14 @@
         "oclcIncludeFile": "databases/urbanNet_lexicon.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_U/urbanNet_Lexicon",
         "lastUpdated": "2023-03-14"
+    },
+    "UrbanNext_Lexicon_Formerly_urbanNet_Lexicon": {
+        "name": "UrbanNext Lexicon (Formerly urbanNet Lexicon)",
+        "stanza": "OCLC/UrbanNext_Lexicon_Formerly_urbanNet_Lexicon.txt",
+        "oclcStanzaId": "UrbanNext_Lexicon_Formerly_urbanNet_Lexicon",
+        "oclcIncludeFile": "databases/urbanNet_lexicon.txt",
+        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_U/UrbanNext_Lexicon_(Formerly_urbanNet_Lexicon)",
+        "lastUpdated": "2026-11-24"
     },
     "US_Documents_Masterfile": {
         "name": "U.S. Documents Masterfile",
