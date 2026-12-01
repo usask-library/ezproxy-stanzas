@@ -1502,7 +1502,7 @@
         "oclcStanzaId": "Boards_Beyond",
         "oclcIncludeFile": "databases/boardsandbeyond.txt",
         "url": "https://help.oclc.org/?title=Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_B/Boards_%26_Beyond",
-        "lastUpdated": "2026-08-03"
+        "lastUpdated": "2026-11-30"
     },
     "BoardVitals": {
         "name": "BoardVitals",
@@ -8672,7 +8672,7 @@
         "oclcStanzaId": "SpringerMaterials",
         "oclcIncludeFile": "databases/springermaterials.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_S/SpringerMaterials",
-        "lastUpdated": "2015-04-29"
+        "lastUpdated": "2026-11-30"
     },
     "Springer_Nature_Experiments": {
         "name": "Springer Nature Experiments (formerly Springer Protocols)",
