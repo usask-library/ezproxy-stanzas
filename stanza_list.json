@@ -8179,7 +8179,7 @@
         "lastUpdated": "2019-12-31"
     },
     "SAM_gov": {
-        "name": "SAM_gov (beta)",
+        "name": "SAM.gov (beta)",
         "stanza": "OCLC/SAM_gov.txt",
         "oclcStanzaId": "SAM_gov_beta",
         "oclcIncludeFile": "databases/sam_gov.txt",
@@ -8272,7 +8272,7 @@
         "lastUpdated": "2016-07-13"
     },
     "Sciencenow": {
-        "name": "Sciencenow (Formerly F1000)",
+        "name": "Sciencenow (formerly F1000)",
         "stanza": "OCLC/Sciencenow.txt",
         "oclcStanzaId": "Sciencenow_formerly_F1000",
         "oclcIncludeFile": [
