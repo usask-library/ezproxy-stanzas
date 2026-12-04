@@ -866,7 +866,7 @@
         "oclcStanzaId": "APS_Journals",
         "oclcIncludeFile": "databases/aps_journals.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_A/APS_Journals",
-        "lastUpdated": "2024-06-03"
+        "lastUpdated": "2026-12-02"
     },
     "AP_Photo_Archive": {
         "name": "AP Photo Archive",
@@ -2582,6 +2582,14 @@
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_C/Consumer_Brand_Analytics",
         "lastUpdated": "2018-07-25"
     },
+    "Contagious": {
+        "name": "Contagious",
+        "stanza": "OCLC/Contagious.txt",
+        "oclcStanzaId": "Contagious",
+        "oclcIncludeFile": "databases/contagious.txt",
+        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_C/Contagious",
+        "lastUpdated": "2026-12-03"
+    },
     "Contemporary_Chinese_Newspaper_Full_Text_Database": {
         "name": "Contemporary Chinese Newspaper Full-Text Database",
         "stanza": "OCLC/Contemporary_Chinese_Newspaper_Full_Text_Database.txt",
@@ -2961,7 +2969,7 @@
         "oclcStanzaId": "Digital_Theatre_Plus",
         "oclcIncludeFile": "databases/digitaltheatreplus.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_D/Digital_Theatre_Plus",
-        "lastUpdated": "2021-12-14"
+        "lastUpdated": "2026-12-02"
     },
     "DigiZeitschriften": {
         "name": "DigiZeitschriften",
@@ -3272,6 +3280,14 @@
         "oclcIncludeFile": "databases/educationweek.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_E/Education_Week",
         "lastUpdated": "2023-06-15"
+    },
+    "Effie_Insights": {
+        "name": "Effie Insights",
+        "stanza": "OCLC/Effie_Insights.txt",
+        "oclcStanzaId": "Effie_Insights",
+        "oclcIncludeFile": "databases/effie_insights.txt",
+        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_E/Effie_Insights",
+        "lastUpdated": "2026-12-03"
     },
     "EHD_Online": {
         "name": "English Historical Documents Online (EHD)",
@@ -3678,7 +3694,7 @@
         "oclcStanzaId": "E_Marefa",
         "oclcIncludeFile": "databases/e-marefa.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_E/E-Marefa",
-        "lastUpdated": "2018-05-16"
+        "lastUpdated": "2026-12-02"
     },
     "Factiva": {
         "name": "Factiva",
@@ -4081,6 +4097,14 @@
         "oclcIncludeFile": "databases/googlescholar.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_G/Google_Scholar",
         "lastUpdated": "2022-10-07"
+    },
+    "Gramophone_Digital": {
+        "name": "Gramophone Digital",
+        "stanza": "OCLC/Gramophone_Digital.txt",
+        "oclcStanzaId": "Gramophone_Digital",
+        "oclcIncludeFile": "databases/gramophone_digital.txt",
+        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_G/Gramophone_Digital",
+        "lastUpdated": "2026-12-02"
     },
     "Grant_Connect": {
         "name": "Grant Connect",
@@ -8876,7 +8900,7 @@
         "oclcStanzaId": "Telos",
         "oclcIncludeFile": "databases/telospress.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_T/Telos",
-        "lastUpdated": "2025-10-22"
+        "lastUpdated": "2026-12-02"
     },
     "Theatre_Record": {
         "name": "Theatre Record",
@@ -9413,7 +9437,7 @@
         "oclcStanzaId": "Warc",
         "oclcIncludeFile": "databases/warc.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_W/Warc",
-        "lastUpdated": "2026-06-04"
+        "lastUpdated": "2026-12-03"
     },
     "War_State_and_Society_WSS": {
         "name": "War State and Society (WSS)",
@@ -9595,7 +9619,7 @@
         "oclcStanzaId": "Work",
         "oclcIncludeFile": "databases/lovethework.txt",
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_W/Work%2C_The",
-        "lastUpdated": "2026-04-21"
+        "lastUpdated": "2026-12-03"
     },
     "WorldShare_ILL_Form": {
         "name": "WorldShare ILL Form",
