@@ -9259,14 +9259,6 @@
         "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_U/UN-iLibrary",
         "lastUpdated": "2022-02-23"
     },
-    "urbanNet_Lexicon": {
-        "name": "urbanNet Lexicon",
-        "stanza": "OCLC/urbanNet_Lexicon.txt",
-        "oclcStanzaId": "urbanNet_Lexicon",
-        "oclcIncludeFile": "databases/urbanNet_lexicon.txt",
-        "url": "https://help.oclc.org/Library_Management/EZproxy/EZproxy_database_stanzas/Database_stanzas_U/urbanNet_Lexicon",
-        "lastUpdated": "2023-03-14"
-    },
     "UrbanNext_Lexicon_Formerly_urbanNet_Lexicon": {
         "name": "UrbanNext Lexicon (Formerly urbanNet Lexicon)",
         "stanza": "OCLC/UrbanNext_Lexicon_Formerly_urbanNet_Lexicon.txt",
